@@ -11,6 +11,28 @@
           },
           "english": [
             "My name is Peter. I want to have my own shop.\nToday is a big day. I am opening a small shop in the city center. I sell fruit and vegetables.\nI come in at seven o'clock in the morning. I open the doors and prepare the goods. The apples are red and the bananas are yellow.\nThe first customer comes at eight o'clock. He buys two apples and one banana. I am very happy.\nDuring the day, many people come. Some buy fruit, others buy vegetables.\nIn the evening, I close the shop. I am tired but happy. My first day is successful."
+          ],
+          "questions": [
+            {
+              "question": "What is Peter's dream?",
+              "answer": "Peter's dream is to have his own shop."
+            },
+            {
+              "question": "What does Peter sell in his shop?",
+              "answer": "Peter sells fruit and vegetables in his shop."
+            },
+            {
+              "question": "What time does Peter open the shop?",
+              "answer": "Peter opens the shop at seven o'clock in the morning."
+            },
+            {
+              "question": "What does the first customer buy?",
+              "answer": "The first customer buys two apples and one banana."
+            },
+            {
+              "question": "How does Peter feel at the end of the day?",
+              "answer": "At the end of the day, Peter feels tired but happy."
+            }
           ]
         },
         "Favorite-movie": {
@@ -22,6 +44,28 @@
           },
           "english": [
             "My favorite movie is called The Lion King.\nI watch this movie often. It is about a young lion named Simba.\nSimba lives in Africa with his family. He has many friends. He goes through many adventures.\nThe movie is interesting and sometimes sad. I like the music and the characters.\nMy favorite character is Simba because he is brave and kind.\nI watch the movie on weekends with my family or friends. I always enjoy it."
+          ],
+          "questions": [
+            {
+              "question": "What is the name of Peter's favorite movie?",
+              "answer": "Peter's favorite movie is called The Lion King."
+            },
+            {
+              "question": "Who is the main character in the movie?",
+              "answer": "The main character in the movie is a young lion named Simba."
+            },
+            {
+              "question": "Where does Simba live?",
+              "answer": "Simba lives in Africa with his family."
+            },
+            {
+              "question": "What does Peter like about the movie?",
+              "answer": "Peter likes the music and the characters in the movie."
+            },
+            {
+              "question": "What is Peter's favorite character in the movie?",
+              "answer": "Peter's favorite character in the movie is Simba because he is brave and kind."
+            }
           ]
         },
         "Training-in-a-Gym": {
@@ -33,6 +77,28 @@
           },
           "english": [
             "Every week I go to the gym. I go to the gym three times a week.\nI want to be healthy and strong.\nFirst, I warm up. Then I run on the treadmill for ten minutes.\nI exercise with dumbbells and do squats. Sometimes I also exercise on the bike.\nAfter the workout, I drink water and rest. I feel good.\nThe training is sometimes hard, but I like it. I want to keep improving."
+          ],
+          "questions": [
+            {
+              "question": "How often does Peter go to the gym?",
+              "answer": "Peter goes to the gym three times a week."
+            },
+            {
+              "question": "What does Peter do before exercising?",
+              "answer": "Peter warms up before exercising."
+            },
+            {
+              "question": "What does Peter do on the treadmill?",
+              "answer": "Peter runs on the treadmill for ten minutes."
+            },
+            {
+              "question": "What equipment does Peter use for exercise?",
+              "answer": "Peter uses dumbbells for exercise."
+            },
+            {
+              "question": "What does Peter do after his workout?",
+              "answer": "Peter drinks water and rests after his workout."
+            }
           ]
         }
       }
@@ -48,6 +114,28 @@
         },
           "english": [
             "My name is Peter. I want to have my own shop.\nToday is a big day. I am opening a small shop in the city center. I sell fruit and vegetables.\nI come in at seven o'clock in the morning. I open the doors and prepare the goods.\nThe first customer comes at eight o'clock. He buys two apples and one banana.\nDuring the day, many people come. Some buy fruit, others buy vegetables.\nIn the evening, I close the shop. I am tired but happy. My first day is successful."
+          ],
+          "questions": [
+            {
+              "question": "What is the name of the shop?",
+              "answer": "The shop is called Peter's Fruit and Vegetable Shop."
+            },
+            {
+              "question": "Where is the shop located?",
+              "answer": "The shop is located in the city center."
+            },
+            {
+              "question": "What does Peter sell in his shop?",
+              "answer": "Peter sells fruit and vegetables in his shop."
+            },
+            {
+              "question": "When does Peter come to the shop?",
+              "answer": "Peter comes to the shop at seven o'clock in the morning."
+            },
+            {
+              "question": "What does Peter do before opening the shop?",
+              "answer": "Peter opens the doors and prepares the goods before opening the shop."
+            }
           ]
         }
       }
